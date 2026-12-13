@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nishchay & Nikita//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nishchay-nikita-wedding-2027@nishchaysm.github.io
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270127
+SUMMARY:Wedding Celebrations – Nishchay & Nikita
+LOCATION:Milan Resort\, Naya Nohra Village Rd\, Kota\, Rajasthan
+DESCRIPTION:Day I (25 Jan): Sagaai 10:30 AM\, Haldi Carnival & Mehndi 12:00
+  Noon\, Ring Ceremony & Sangeet 6:00 PM.\nDay II (26 Jan): Bhaat 9:00 AM\,
+  Nikaasi 1:00 PM (B-55\, Moti Nagar Vistar\, Thekda Road\, Borkheda)\, Paa
+ nigrahan Sanskar 6:00 PM\, Reception 8:00 PM.
+URL:https://nishchaysm.github.io/Nishchay-Wedding/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
